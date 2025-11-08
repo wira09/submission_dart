@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
-import '../model/kumpulanteam.dart';
+import '../model/kumpulan_team.dart';
 import '../templates/bottomnavigations.dart';
 
 class DetailTeam extends StatelessWidget {
   final FootballTeam team;
-
-  const DetailTeam({Key? key, required this.team}) : super(key: key);
+  const DetailTeam({super.key, required this.team});
 
   @override
   Widget build(BuildContext context) {

@@ -10,7 +10,7 @@ class BottomNavigations extends StatelessWidget {
       type: BottomNavigationBarType.fixed,
       backgroundColor: const Color.fromARGB(255, 0, 157, 255),
       selectedItemColor: Colors.white,
-      unselectedItemColor: Colors.white.withOpacity(.60),
+      unselectedItemColor: Colors.white.withValues(alpha: 0.5), // Jika tersedia
       selectedFontSize: 14,
       unselectedFontSize: 14,
       currentIndex: currentIndex,

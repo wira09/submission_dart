@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 // import bottom
 import '../templates/bottomnavigations.dart';
-import '../model/kumpulanteam.dart';
+import '../model/kumpulan_team.dart';
 
 class Favorite extends StatelessWidget {
   const Favorite({super.key});
@@ -59,7 +59,7 @@ class Favorite extends StatelessWidget {
                             },
                           ),
                         ),
-                        ButtonBar(
+                        OverflowBar(
                           alignment: MainAxisAlignment.start,
                           children: [
                             TextButton(

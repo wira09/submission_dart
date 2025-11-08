@@ -18,7 +18,7 @@ class FootballTeam {
   });
 }
 
-final footballTeams = [
+const List<FootballTeam> footballTeams = [
   FootballTeam(
     name: 'AC Milan',
     location: 'Milan, Italia',
