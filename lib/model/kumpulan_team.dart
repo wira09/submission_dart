@@ -121,7 +121,7 @@ const List<FootballTeam> footballTeams = [
     location: 'Paris, France',
     description:
         'PSG telah mendominasi sepak bola Prancis dengan banyak gelar domestik dan terus berusaha meraih kesuksesan di Eropa.',
-    championsLeague: '0',
+    championsLeague: '1',
     domesticLeague: '11',
     imageAsset: 'assets/images/psg.png',
     imageUrls: [
